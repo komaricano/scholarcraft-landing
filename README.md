@@ -1,18 +1,24 @@
-# ScholarCraft — Paper & Poster Competition Learning Platform (Landing Page Prototype)
+# ScholarCraft — Paper & Poster Competition Learning Platform
 
-Prototipe landing page HTML, Vanilla CSS, dan JavaScript untuk **ScholarCraft**, aplikasi pembelajaran terstruktur khusus **Paper & Poster Competition** (LKTI, PKM/PIMNAS, dan konferensi ilmiah) berbasis sumber terpercaya 3-Tier.
+Web app pembelajaran interaktif berbasis HTML5, Vanilla CSS, dan JavaScript untuk **ScholarCraft** — platform belajar terstruktur khusus **Paper & Poster Competition** (LKTI, PKM/PIMNAS, *Engineering Design & Policy Paper*, dan konferensi ilmiah) yang seluruh materinya dikurasi dan diverifikasi dari sumber tepercaya.
 
-## Fitur di Prototipe Ini
-- **Hero & Focus Selector:** Memilih jalur belajar (*Paper & LKTI*, *Poster Ilmiah*, atau *Keduanya*) yang tersinkronisasi dengan pratinjau anatomi IMRaD vs *#BetterPoster* dan silabus kurikulum.
-- **Interactive Curriculum Explorer (9 Modul):** Track A (A1–A5: Paper & LKTI) dan Track B (B1–B4: Scientific Poster & Pitching), masing-masing berisi tujuan belajar, materi inti, panduan *Lakukan vs Hindari*, serta referensi primer terverifikasi.
-- **Bank Sumber Terverifikasi 3-Tier:** Indeks direktori sumber resmi dari Purdue OWL, MIT CommLab, Stanford Online, Elsevier Researcher Academy, Harvard Catalyst, Simbelmawa Kemdiktisaintek (PKM/PIMNAS), Mike Morrison Ph.D., Prof. Colin Purrington, dan Scribbr—dilengkapi filter interaktif.
-- **Rubrik Evaluasi Mandiri:** Checklist interaktif untuk audit draf paper (IMRaD) dan poster ilmiah dengan kalkulasi *Readiness Score* secara langsung.
+**Live Website (GitHub Pages):** https://komaricano.github.io/scholarcraft-landing/
+
+## Fitur Utama
+- **Hero & Focus Selector:** Memilih fokus belajar (*Paper & Engineering*, *Poster Ilmiah*, atau *Keduanya*) yang tersinkronisasi dengan pratinjau anatomi paper desain rekayasa vs *#BetterPoster* dan silabus kurikulum.
+- **Kurikulum 12 Modul (Track A & Track B):**
+  - **Track A (`A1`–`A8`):** Riset ide & *research gap*, *literature review*, struktur IMRaD vs *Engineering Design & Policy Paper*, penulisan persamaan & uji sensitivitas, desain gambar teknis (*GIS, cross-section, caption*), gaya penulisan & *AI Disclosure*, kelayakan/keterbatasan, hingga transisi abstrak → full paper & *proofreading* 3 lapis.
+  - **Track B (`B1`–`B4`):** Transformasi paper ke poster, tata letak *#BetterPoster* / *#EvenBetterPoster*, visualisasi data & grafis cetak 300 DPI, serta *elevator pitch* 30 detik–2 menit & Q&A juri.
+- **Studio Bedah Bagian Paper Interaktif (`#studio`):** 6 tab (*Abstrak, Pendahuluan, Metodologi & Rumus, Hasil & Gambar, Diskusi & Kelayakan, Kesimpulan & AI Disclosure*) lengkap dengan rumus kalimat-per-kalimat, perbandingan langsung draf lemah vs kuat, dan pertanyaan uji cepat ala juri.
+- **Bank Sumber Terverifikasi (58 Referensi):** Terdiri dari 34 video/Shorts YouTube (dengan *timestamp*), 18 panduan resmi universitas/IEEE/Elsevier & PDF PKM/PIMNAS 2026 (Purdue OWL, MIT CommLab, Stanford, IEEE Author Center, Elsevier, Harvard Catalyst, KU Leuven, Simbelmawa Kemdiktisaintek), serta 6 akun resmi TikTok & IG Reels akademisi terverifikasi silang—dilengkapi pencarian kata kunci dan 7 filter.
+- **Rubrik Evaluasi Mandiri (3 Mode):** Checklist interaktif untuk **Engineering / Design Paper** (8 poin), **Paper Riset IMRaD** (5 poin), dan **Poster Ilmiah** (5 poin) dengan kalkulasi *Readiness Score* langsung.
 
 ## Struktur File
 - `index.html` — Struktur halaman semantik HTML5
 - `styles.css` — Design system Vanilla CSS (Academic Blue palette, Inter & Plus Jakarta Sans, responsif desktop & mobile)
-- `script.js` — Data kurikulum, bank sumber, filter direktori, dan kalkulator rubrik interaktif
-- `PRD.md` — Product Requirements Document (v1.0) yang menjadi acuan prototipe ini
+- `script.js` — Data 12 modul kurikulum, 6 bagian Paper Studio, 58 sumber terverifikasi, filter/pencarian, dan kalkulator rubrik 3 mode
+- `RESOURCES.md` — Katalog lengkap 58 sumber belajar terverifikasi beserta tautan dan sorotan isi
+- `PRD.md` — Product Requirements Document (v1.0) yang menjadi acuan platform ini
 
 ## Cara Menjalankan Lokal
 Cukup buka `index.html` langsung di browser, atau jalankan server statis sederhana:

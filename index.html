@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ScholarCraft — Belajar Paper &amp; Poster Competition dari Sumber Terpercaya</title>
-  <meta name="description" content="Panduan belajar terstruktur untuk kompetisi karya tulis ilmiah (LKTI, PKM/PIMNAS, konferensi) dan scientific poster dari Purdue OWL, MIT, Stanford, Elsevier, dan akademisi terverifikasi." />
+  <meta name="description" content="Panduan belajar terstruktur untuk kompetisi karya tulis ilmiah (LKTI, PKM/PIMNAS, engineering &amp; policy paper) dan scientific poster dari Purdue OWL, MIT, Stanford, IEEE, Elsevier, dan akademisi terverifikasi." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -26,13 +26,14 @@
 
       <nav class="nav" aria-label="Navigasi utama">
         <a href="#kurikulum" class="nav__link">Kurikulum</a>
+        <a href="#studio" class="nav__link">Bedah Paper</a>
         <a href="#sumber" class="nav__link">Bank Sumber</a>
         <a href="#rubrik" class="nav__link">Rubrik Evaluasi</a>
       </nav>
 
       <div class="header-actions">
         <a href="#rubrik" class="btn btn--secondary btn--sm" id="nav-rubric-btn">Cek Draf Karya</a>
-        <a href="#kurikulum" class="btn btn--primary btn--sm" id="nav-start-btn">Mulai Belajar</a>
+        <a href="#studio" class="btn btn--primary btn--sm" id="nav-start-btn">Bedah Paper</a>
         <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -44,8 +45,9 @@
     </div>
 
     <nav class="mobile-drawer" id="mobile-drawer" aria-label="Navigasi mobile">
-      <a href="#kurikulum" class="nav__link">Kurikulum (9 Modul)</a>
-      <a href="#sumber" class="nav__link">Bank Sumber Terpercaya</a>
+      <a href="#kurikulum" class="nav__link">Kurikulum (12 Modul)</a>
+      <a href="#studio" class="nav__link">Bedah Bagian Paper</a>
+      <a href="#sumber" class="nav__link">Bank Sumber (58 Referensi)</a>
       <a href="#rubrik" class="nav__link">Rubrik Evaluasi Mandiri</a>
     </nav>
   </header>
@@ -58,23 +60,23 @@
           <span class="section__label">Paper &amp; Poster Competition</span>
           <h1 class="heading-xl">Belajar menyusun paper dan poster ilmiah sesuai standar juri.</h1>
           <p class="lead hero__lead">
-            Kurikulum 9 modul untuk persiapan LKTI, PKM/PIMNAS, dan konferensi mahasiswa.
-            Seluruh materi disarikan dari panduan universitas, penerbit jurnal resmi, dan video YouTube akademisi terverifikasi.
+            Kurikulum 12 modul untuk persiapan LKTI, PKM/PIMNAS, paper desain rekayasa, dan konferensi mahasiswa.
+            Seluruh materi disarikan dari Purdue OWL, MIT, Stanford, IEEE, Elsevier, serta 34+ video YouTube terverifikasi.
           </p>
 
           <div class="hero__actions">
-            <a href="#kurikulum" class="btn btn--primary" id="hero-start-cta">Buka Kurikulum</a>
+            <a href="#studio" class="btn btn--primary" id="hero-start-cta">Buka Bedah Bagian Paper</a>
             <a href="#rubrik" class="btn btn--secondary" id="hero-rubric-cta">Uji Kesiapan Draf</a>
           </div>
 
           <div class="hero-focus">
             <p class="hero-focus__label">Fokus yang ingin kamu pelajari sekarang:</p>
             <div class="hero-focus__controls" role="group" aria-label="Pilih fokus jalur belajar">
-              <button type="button" class="focus-pill" id="focus-paper" data-focus="paper" aria-pressed="true">Paper &amp; LKTI</button>
+              <button type="button" class="focus-pill" id="focus-paper" data-focus="paper" aria-pressed="true">Paper &amp; Engineering</button>
               <button type="button" class="focus-pill" id="focus-poster" data-focus="poster" aria-pressed="false">Poster Ilmiah</button>
               <button type="button" class="focus-pill" id="focus-both" data-focus="both" aria-pressed="false">Keduanya</button>
             </div>
-            <p class="hero-focus__meta" id="focus-hint">Jalur disarankan: Track A (5 modul · estimasi 3,5 jam belajar)</p>
+            <p class="hero-focus__meta" id="focus-hint">Jalur disarankan: Track A (8 modul lengkap · IMRaD + Desain Rekayasa + AI Disclosure)</p>
           </div>
         </div>
 
@@ -85,29 +87,29 @@
               <button type="button" class="specimen-tab" role="tab" id="tab-specimen-paper" aria-selected="true" aria-controls="specimen-paper">Struktur Paper</button>
               <button type="button" class="specimen-tab" role="tab" id="tab-specimen-poster" aria-selected="false" aria-controls="specimen-poster">Layout Poster</button>
             </div>
-            <span class="specimen__tag" id="specimen-tag">Standar IMRaD</span>
+            <span class="specimen__tag" id="specimen-tag">IMRaD + Engineering</span>
           </div>
 
           <!-- Paper Specimen -->
           <div class="specimen__body" id="specimen-paper" role="tabpanel" aria-labelledby="tab-specimen-paper">
-            <h2 class="specimen-paper__title">Optimasi Biofilter Karbon Aktif Berbasis Limbah Sekam Padi untuk Penurunan COD Air Limbah Tekstil</h2>
-            <p class="specimen-paper__sub">Contoh anatomi naskah siap kompetisi · Sitasi APA 7th</p>
+            <h2 class="specimen-paper__title">Controlled Reshaping of Rock Sills for a Subsiding Mud Coast (Sayung, Demak)</h2>
+            <p class="specimen-paper__sub">Contoh anatomi paper desain rekayasa &amp; kebijakan · Sitasi APA 7th</p>
             <div class="anatomy-list">
               <div class="anatomy-item">
                 <span class="anatomy-item__key">Abstrak</span>
-                <div class="anatomy-item__val"><strong>150–250 kata:</strong> memuat masalah, celah riset, metode, angka hasil inti, dan kesimpulan.</div>
-              </div>
-              <div class="anatomy-item">
-                <span class="anatomy-item__key">Pendahuluan</span>
-                <div class="anatomy-item__val"><strong>Alur corong:</strong> konteks masalah → kajian pustaka → <em>research gap</em> → tujuan spesifik.</div>
+                <div class="anatomy-item__val"><strong>150–250 kata:</strong> data lokasi, celah solusi lama, metode inti, angka hasil utama, dan implikasi kebijakan.</div>
               </div>
               <div class="anatomy-item">
                 <span class="anatomy-item__key">Metodologi</span>
-                <div class="anatomy-item__val"><strong>Reprodusibel:</strong> variabel, bahan, dan tahapan uji dijelaskan rinci tanpa ambigu.</div>
+                <div class="anatomy-item__val"><strong>Rumus + Batas Validitas:</strong> AHP (CR &lt; 0,1), persamaan stabilitas &amp; transmisi gelombang, cek geoteknik, dan DAPP.</div>
               </div>
               <div class="anatomy-item">
-                <span class="anatomy-item__key">Hasil &amp; Diskusi</span>
-                <div class="anatomy-item__val"><strong>Objektif &amp; kritis:</strong> data dibandingkan dengan studi terdahulu beserta keterbatasannya.</div>
+                <span class="anatomy-item__key">Hasil &amp; Gambar</span>
+                <div class="anatomy-item__val"><strong>Berbasis Figure:</strong> peta GIS, cross-section sebelum/sesudah reshaping, volume top-up, dan grafik sensitivitas break-even.</div>
+              </div>
+              <div class="anatomy-item">
+                <span class="anatomy-item__key">Diskusi &amp; AI</span>
+                <div class="anatomy-item__val"><strong>Feasibility + Disclosure:</strong> komparasi biaya, keterbatasan jujur, dan pernyataan transparan penggunaan AI.</div>
               </div>
             </div>
           </div>
@@ -118,26 +120,26 @@
               <div class="poster-highlight">
                 <div>
                   <div class="poster-highlight__kicker">Temuan Utama (#BetterPoster)</div>
-                  <p class="poster-highlight__stat">Biofilter sekam padi menurunkan COD hingga 84,2% dengan biaya 60% lebih rendah.</p>
+                  <p class="poster-highlight__stat">Rock sill fleksibel membeli waktu 5–10 tahun sementara kebijakan air tanah menentukan jalur adaptasi.</p>
                 </div>
                 <div class="poster-highlight__qr">
                   <span class="poster-highlight__qr-box">QR</span>
-                  <span>Pindai untuk paper lengkap &amp; lampiran data</span>
+                  <span>Pindai untuk full paper, rumus &amp; peta prioritas</span>
                 </div>
               </div>
 
               <div class="poster-side">
                 <div class="poster-note">
-                  <div class="poster-note__label">Konteks &amp; Metode Singkat</div>
-                  <p class="poster-note__text">3 poin ringkas + diagram alur uji filtrasi 3 variasi aktivasi suhu.</p>
+                  <div class="poster-note__label">Diagnosis &amp; Metode Singkat</div>
+                  <p class="poster-note__text">Subsidence 8,35–8,71 cm/thn → AHP (Defend/Convert/Relocate) + DAPP.</p>
                 </div>
                 <div class="poster-note">
-                  <div class="poster-note__label">Grafik Perbandingan Utama</div>
-                  <p class="poster-note__text">1 grafik batang bersih dengan label angka langsung di atas puncak data.</p>
+                  <div class="poster-note__label">Visual Utama (Cross-Section)</div>
+                  <p class="poster-note__text">Skema profil sill awal vs reshaped + grafik break-even subsidence.</p>
                 </div>
                 <div class="poster-note">
                   <div class="poster-note__label">Kesimpulan &amp; Dampak</div>
-                  <p class="poster-note__text">Layak diterapkan pada IKM tekstil skala kecil tanpa reagen mahal.</p>
+                  <p class="poster-note__text">Model adaptif yang dapat dirawat untuk pesisir lumpur Pantura Jawa.</p>
                 </div>
               </div>
             </div>
@@ -159,61 +161,29 @@
           <span>Purdue OWL</span>
           <span>MIT CommLab</span>
           <span>Stanford Online</span>
-          <span>Elsevier Researcher Academy</span>
+          <span>IEEE Author Center</span>
+          <span>Elsevier</span>
           <span>Harvard Catalyst</span>
-          <span>Simbelmawa Kemdiktisaintek</span>
+          <span>Kemdiktisaintek</span>
         </div>
       </div>
     </div>
 
-    <!-- Reality Check: Concrete Comparison (Unslopped Value Prop) -->
-    <section class="section" id="perbedaan">
+    <!-- Curriculum Explorer (Expanded to 12 Modules: 8 Paper + 4 Poster) -->
+    <section class="section" id="kurikulum">
       <div class="container">
         <div class="section__header">
-          <span class="section__label">Fokus Pembelajaran</span>
-          <h2 class="heading-lg">Kenapa banyak draf lomba gugur di tahap awal—dan cara memperbaikinya.</h2>
+          <span class="section__label">Kurikulum 12 Modul</span>
+          <h2 class="heading-lg">Dari mencari gap riset hingga rumus teknik, gambar ilmiah, dan poster.</h2>
           <p class="lead">
-            Sebagian besar peserta sebenarnya punya ide bagus, tetapi kehilangan poin penilaian karena penulisan yang bertele-tele, referensi lemah, atau poster yang sulit dibaca.
-          </p>
-        </div>
-
-        <div class="contrast-grid">
-          <div class="contrast-col">
-            <h3 class="contrast-col__title">Hambatan yang paling sering terjadi</h3>
-            <ul class="contrast-list">
-              <li><strong>Belajar dari tips yang tidak seragam:</strong> mencari referensi acak di blog atau media sosial yang tidak mengacu pada kaidah penulisan ilmiah.</li>
-              <li><strong>Abstrak dan gap riset kabur:</strong> latar belakang terlalu panjang, tetapi tidak jelas apa kebaruan (<em>novelty</em>) yang ditawarkan ke juri.</li>
-              <li><strong>Poster berubah menjadi dinding teks:</strong> menyalin paragraf paper berukuran kecil sehingga juri kesulitan menangkap inti riset dalam 10 detik.</li>
-            </ul>
-          </div>
-
-          <div class="contrast-col contrast-col--blue">
-            <h3 class="contrast-col__title">Yang kamu kerjakan di ScholarCraft</h3>
-            <ul class="contrast-list">
-              <li><strong>Jalur terurut 9 modul:</strong> langkah jelas dari membedah <em>guidebook</em> lomba, mencari jurnal primer, menulis IMRaD, sampai menyiapkan sesi Q&amp;A.</li>
-              <li><strong>Rujukan terverifikasi 3-Tier:</strong> ringkasan berbahasa Indonesia yang terhubung langsung ke panduan universitas, PDF resmi PKM/PIMNAS, dan YouTube akademisi.</li>
-              <li><strong>Audit mandiri berbasis rubrik:</strong> checklist konkret untuk memeriksa kesiapan paper dan poster sebelum batas pengumpulan.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Curriculum Explorer (PRD Section 4) -->
-    <section class="section section--white" id="kurikulum">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__label">Kurikulum</span>
-          <h2 class="heading-lg">Dua jalur belajar: Paper &amp; Poster.</h2>
-          <p class="lead">
-            Pilih jalur di bawah ini lalu klik setiap modul untuk melihat silabus inti, panduan <em>Do vs Don't</em>, dan sumber referensi utamanya.
+            Track A sekarang mencakup penulisan <em>Engineering Design &amp; Policy Paper</em>—termasuk persamaan matematis, uji sensitivitas, gambar teknis, kelayakan implementasi, dan <em>AI Disclosure Statement</em>.
           </p>
         </div>
 
         <div class="track-switch" role="tablist" aria-label="Pilih jalur kurikulum">
           <button type="button" class="track-btn" role="tab" id="tab-track-a" data-track="paper" aria-selected="true">
-            <span>Track A: Scientific Paper &amp; LKTI</span>
-            <span class="track-btn__meta">5 modul</span>
+            <span>Track A: Scientific &amp; Engineering Paper</span>
+            <span class="track-btn__meta">8 modul</span>
           </button>
           <button type="button" class="track-btn" role="tab" id="tab-track-b" data-track="poster" aria-selected="false">
             <span>Track B: Scientific Poster &amp; Pitching</span>
@@ -228,38 +198,62 @@
       </div>
     </section>
 
-    <!-- Trusted Resource Directory (PRD Section 5 & F-04) -->
+    <!-- NEW: Interactive Paper Writing Studio (Bedah Bagian Paper) -->
+    <section class="section section--white" id="studio">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Studio Penulisan Interaktif</span>
+          <h2 class="heading-lg">Bedah bagian paper: rumus kalimat &amp; contoh draf lemah vs kuat.</h2>
+          <p class="lead">
+            Klik tiap bagian paper di bawah ini untuk melihat urutan kalimat yang bekerja di hadapan juri, perbandingan langsung tulisan lemah vs tajam, serta pertanyaan kritis yang biasa diajukan penguji.
+          </p>
+        </div>
+
+        <div class="studio-tabs" role="tablist" aria-label="Pilih bagian paper yang ingin dibedah" id="studio-tabs">
+          <button type="button" class="studio-tab" role="tab" data-studio="abstract" aria-selected="true">1. Abstrak</button>
+          <button type="button" class="studio-tab" role="tab" data-studio="intro" aria-selected="false">2. Pendahuluan</button>
+          <button type="button" class="studio-tab" role="tab" data-studio="methods" aria-selected="false">3. Metodologi &amp; Rumus</button>
+          <button type="button" class="studio-tab" role="tab" data-studio="results" aria-selected="false">4. Hasil &amp; Gambar</button>
+          <button type="button" class="studio-tab" role="tab" data-studio="discussion" aria-selected="false">5. Diskusi &amp; Kelayakan</button>
+          <button type="button" class="studio-tab" role="tab" data-studio="disclosure" aria-selected="false">6. Kesimpulan &amp; AI Disclosure</button>
+        </div>
+
+        <article class="studio-card" id="studio-content" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- Trusted Resource Directory (58 Verified Resources) -->
     <section class="section" id="sumber">
       <div class="container">
         <div class="section__header">
           <span class="section__label">Bank Sumber Terverifikasi</span>
-          <h2 class="heading-lg">Hanya dari referensi yang kredibel di dunia akademik.</h2>
+          <h2 class="heading-lg">58 referensi terkurasi—setiap tautan dicek langsung.</h2>
           <p class="lead">
-            Setiap sumber melewati klasifikasi 3-Tier agar kamu tahu persis siapa penulisnya, dari institusi mana asalnya, dan relevan untuk modul apa.
+            Mencakup 34 video/Shorts YouTube lengkap dengan timestamp, 18 panduan universitas/IEEE/Elsevier &amp; PDF resmi PKM/PIMNAS 2026, serta 6 akun resmi TikTok &amp; IG Reels akademisi.
           </p>
         </div>
 
         <div class="tier-summary">
           <div>
             <span class="tag tag--tier1">Tier 1 · Institusi Resmi</span>
-            <h3 class="tier-summary__title">Universitas &amp; Penerbit Jurnal</h3>
-            <p class="tier-summary__desc">Purdue OWL, MIT CommLab, Stanford, Harvard Catalyst, Elsevier, dan pedoman resmi PKM/PIMNAS Kemdiktisaintek.</p>
+            <h3 class="tier-summary__title">Universitas, IEEE &amp; Lembaga Resmi</h3>
+            <p class="tier-summary__desc">Purdue OWL, MIT CommLab, Stanford, IEEE Author Center, Harvard Catalyst, KU Leuven, Elsevier, dan PDF resmi PKM/PIMNAS 2026.</p>
           </div>
           <div>
             <span class="tag tag--tier2">Tier 2 · Akademisi Ph.D.</span>
             <h3 class="tier-summary__title">Peneliti &amp; Praktisi Sains</h3>
-            <p class="tier-summary__desc">Dosen serta peneliti dengan rekam jejak publikasi dan pengajaran komunikasi ilmiah (Mike Morrison Ph.D., Prof. David Stuckler, Dr. Andy Stapleton, Prof. Tirta Mursitama).</p>
+            <p class="tier-summary__desc">Dosen serta peneliti aktif (Mike Morrison Ph.D., Prof. David Stuckler, Dr. Andy Stapleton, UCLA Di Carlo Lab, Prof. Tirta Mursitama).</p>
           </div>
           <div>
-            <span class="tag tag--tier3">Tier 3 · Editorial Akademik</span>
-            <h3 class="tier-summary__title">Platform Edukasi Riset</h3>
-            <p class="tier-summary__desc">Seri tutorial terstruktur dengan standar editorial ketat untuk panduan teknis langkah demi langkah (Scribbr).</p>
+            <span class="tag tag--tier3">Tier 3 · Editorial &amp; Sosial</span>
+            <h3 class="tier-summary__title">Tutorial Langkah-demi-Langkah</h3>
+            <p class="tier-summary__desc">Seri video Scribbr, Wordvice, tutorial PowerPoint/Canva, plus 6 akun resmi TikTok &amp; IG Reels yang diverifikasi dari kanal YouTube aslinya.</p>
           </div>
         </div>
 
         <div class="directory-controls">
-          <input type="search" id="resource-search" class="search-input" placeholder="Cari topik, kreator, Zotero, Canva, PIMNAS..." aria-label="Cari sumber belajar" />
-          <span class="directory-count" id="resource-count">50 sumber terkurasi</span>
+          <input type="search" id="resource-search" class="search-input" placeholder="Cari topik, kreator, IEEE, figure, AI, Zotero, Canva, PIMNAS..." aria-label="Cari sumber belajar" />
+          <span class="directory-count" id="resource-count">58 sumber terkurasi</span>
         </div>
 
         <div class="directory-toolbar">
@@ -277,42 +271,43 @@
         <div class="resource-index" id="resource-grid"></div>
 
         <p class="ethics-strip">
-          <strong>Catatan hak cipta:</strong> Video YouTube diputar melalui embed resmi dengan kredit penuh kreator, sedangkan panduan web dan PDF disajikan sebagai ringkasan orisinal Bahasa Indonesia disertai tautan langsung ke dokumen primer.
+          <strong>Catatan verifikasi &amp; hak cipta:</strong> Seluruh 52 tautan YouTube, web universitas, dan PDF telah dibuka langsung untuk memastikan isi lengkap. Enam tautan TikTok &amp; Instagram merupakan akun resmi yang diverifikasi silang dari deskripsi YouTube kreator (memerlukan aplikasi/login TikTok &amp; IG).
         </p>
       </div>
     </section>
 
-    <!-- Interactive Self-Check Rubric (PRD F-05) -->
+    <!-- Interactive Self-Check Rubric (3 Tabs: IMRaD, Engineering Design, Poster) -->
     <section class="section section--white" id="rubrik">
       <div class="container">
         <div class="section__header">
           <span class="section__label">Evaluasi Mandiri</span>
           <h2 class="heading-lg">Periksa kesiapan draf sebelum dikirim ke panitia.</h2>
           <p class="lead">
-            Centang poin yang sudah terpenuhi pada naskah atau postermu saat ini untuk melihat gambaran skor kesiapan dan area yang masih perlu diperkuat.
+            Pilih jenis karyamu—sekarang sudah dilengkapi rubrik khusus <strong>Engineering / Design Paper</strong> untuk menguji kelengkapan rumus, asumsi teknis, gambar, kelayakan, dan <em>AI Disclosure</em>.
           </p>
         </div>
 
         <div class="rubric-layout">
           <div class="rubric-box">
             <div class="rubric-tabs" role="tablist" aria-label="Pilih rubrik evaluasi">
-              <button type="button" class="specimen-tab" role="tab" id="rubric-tab-paper" data-rubric="paper" aria-selected="true">Audit Paper (IMRaD)</button>
-              <button type="button" class="specimen-tab" role="tab" id="rubric-tab-poster" data-rubric="poster" aria-selected="false">Audit Poster Ilmiah</button>
+              <button type="button" class="specimen-tab" role="tab" id="rubric-tab-engineering" data-rubric="engineering" aria-selected="true">Engineering / Design Paper</button>
+              <button type="button" class="specimen-tab" role="tab" id="rubric-tab-paper" data-rubric="paper" aria-selected="false">Paper Riset (IMRaD)</button>
+              <button type="button" class="specimen-tab" role="tab" id="rubric-tab-poster" data-rubric="poster" aria-selected="false">Poster Ilmiah</button>
             </div>
             <div class="checklist" id="rubric-checklist"></div>
           </div>
 
           <aside class="score-panel" aria-live="polite">
             <h3 class="sheet-heading">Skor Kesiapan Draf</h3>
-            <div class="score-panel__number" id="readiness-score">40%</div>
-            <div class="score-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" id="readiness-bar">
-              <div class="score-bar__fill" id="readiness-fill" style="width: 40%;"></div>
+            <div class="score-panel__number" id="readiness-score">25%</div>
+            <div class="score-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25" id="readiness-bar">
+              <div class="score-bar__fill" id="readiness-fill" style="width: 25%;"></div>
             </div>
             <p class="score-panel__status" id="readiness-status">Perlu Penguatan Struktur &amp; Bukti</p>
             <p class="score-panel__advice" id="readiness-advice">
-              Tinjau poin yang belum tercentang lalu buka modul terkait untuk memperkuat argumen ilmiah dan kepatuhan format sebelum pengumpulan.
+              Tinjau poin yang belum tercentang lalu buka modul atau Studio Bedah Paper untuk memperkuat argumen ilmiah sebelum pengumpulan.
             </p>
-            <a href="#kurikulum" class="btn btn--primary" id="rubric-learn-btn">Buka Modul Terkait</a>
+            <a href="#studio" class="btn btn--primary" id="rubric-learn-btn">Buka Studio Bedah Paper</a>
           </aside>
         </div>
       </div>
@@ -322,14 +317,14 @@
     <section class="cta-section" id="mulai">
       <div class="container cta-section__inner">
         <div class="cta-section__copy">
-          <h2 class="cta-section__title">Mulai dari Modul A1 dan susun kerangka karyamu hari ini.</h2>
+          <h2 class="cta-section__title">Mulai dari angka dan gambar dulu, lalu tulis paragraf yang tajam.</h2>
           <p class="cta-section__desc">
-            Akses seluruh silabus, bank sumber terverifikasi, dan checklist rubrik juri tanpa perlu berpindah-pindah tab mencari referensi dasar.
+            Gunakan kurikulum 12 modul, studio bedah bagian paper, 58 sumber terverifikasi, dan rubrik audit mandiri untuk menyelesaikan paper terbaikmu.
           </p>
         </div>
         <div class="cta-section__actions">
-          <a href="#kurikulum" class="btn btn--light" id="footer-cta-start">Lihat Kurikulum</a>
-          <a href="#sumber" class="btn btn--ghost-light" id="footer-cta-library">Jelajahi Bank Sumber</a>
+          <a href="#studio" class="btn btn--light" id="footer-cta-start">Mulai Bedah Paper</a>
+          <a href="#sumber" class="btn btn--ghost-light" id="footer-cta-library">Jelajahi 58 Sumber</a>
         </div>
       </div>
     </section>
@@ -338,10 +333,11 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <div>
-        <strong>ScholarCraft</strong> — Prototipe Landing Page Pembelajaran Paper &amp; Poster Competition (berdasarkan PRD v1.0).
+        <strong>ScholarCraft</strong> — Platform Pembelajaran Paper &amp; Poster Competition (12 Modul · Studio Penulisan · 58 Sumber Terverifikasi).
       </div>
       <div class="footer-links">
         <a href="#kurikulum">Kurikulum</a>
+        <a href="#studio">Bedah Paper</a>
         <a href="#sumber">Bank Sumber</a>
         <a href="#rubrik">Rubrik Evaluasi</a>
         <a href="#top">Ke atas ↑</a>

@@ -943,6 +943,146 @@ button {
 }
 
 /* ==========================================================================
+   Paper Writing Studio — Bedah Bagian Paper (Before/After + Blueprint)
+   ========================================================================== */
+.studio-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.studio-tab {
+  padding: 9px 15px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background-color: var(--bg-surface);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: all 150ms var(--ease);
+}
+
+.studio-tab:hover {
+  border-color: var(--blue-primary);
+  color: var(--blue-primary);
+}
+
+.studio-tab[aria-selected="true"] {
+  background-color: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #FFFFFF;
+}
+
+.studio-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.blueprint-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  counter-reset: bp;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.blueprint-steps li {
+  counter-increment: bp;
+  position: relative;
+  padding-left: 34px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.blueprint-steps li::before {
+  content: counter(bp);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--blue-soft);
+  color: var(--blue-deep);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.blueprint-steps strong {
+  color: var(--ink-primary);
+}
+
+.compare-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.example-box {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  line-height: 1.62;
+  border: 1px solid var(--line-subtle);
+}
+
+.example-box--weak {
+  background-color: var(--rose-soft);
+  border-color: #FECDD3;
+  color: var(--rose-text);
+}
+
+.example-box--strong {
+  background-color: var(--blue-soft);
+  border-color: var(--blue-soft-border);
+  color: var(--blue-deep);
+}
+
+.example-box__tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.example-box p {
+  margin: 0;
+}
+
+.jury-probe {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-page);
+  border-left: 3px solid var(--blue-primary);
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--ink-secondary);
+}
+
+.jury-probe strong {
+  color: var(--ink-primary);
+}
+
+/* ==========================================================================
    Trusted Resource Directory — Scannable Academic Index (Unslopped!)
    ========================================================================== */
 .tier-summary {
@@ -1160,6 +1300,7 @@ button {
 
 .rubric-tabs {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 6px;
   padding: 4px;
   background-color: var(--bg-tint);
@@ -1344,6 +1485,7 @@ button {
 @media (max-width: 960px) {
   .hero__grid,
   .syllabus-grid,
+  .studio-grid,
   .rubric-layout,
   .contrast-grid {
     grid-template-columns: 1fr;
@@ -1399,6 +1541,7 @@ button {
   }
 
   .module-sheet,
+  .studio-card,
   .rubric-box,
   .score-panel {
     padding: 20px;

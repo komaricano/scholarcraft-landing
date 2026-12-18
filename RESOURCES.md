@@ -1,8 +1,8 @@
-# Katalog Sumber Belajar Terverifikasi — Paper & Poster Competition (50 Sumber)
+# Katalog Sumber Belajar Terverifikasi — Paper & Poster Competition (58 Sumber)
 
 > [!NOTE]
 > **Hasil Audit Aksesibilitas & Kelengkapan Data:**
-> - **44 Sumber Terverifikasi Penuh (Bisa Dibuka Langsung Tanpa Login):** Terdiri dari **32 video/Shorts YouTube** dan **12 panduan web universitas / PDF resmi**. Seluruh 44 tautan ini telah dibuka langsung untuk memastikan judul, kreator, isi materi, dan *timestamp*-nya lengkap.
+> - **52 Sumber Terverifikasi Penuh (Bisa Dibuka Langsung Tanpa Login):** Terdiri dari **34 video/Shorts YouTube** dan **18 panduan web universitas, IEEE, Elsevier & PDF resmi**. Seluruh 52 tautan ini telah dibuka langsung untuk memastikan judul, kreator, isi materi, dan *timestamp*-nya lengkap.
 > - **6 Akun Resmi TikTok & Instagram Reels (Verifikasi Silang):** TikTok dan Instagram membatasi akses penelusuran web tanpa login (*login wall*), sehingga isi video individualnya tidak dapat dibuka otomatis oleh browser anonim. Keenam akun di bawah **diverifikasi silang langsung dari deskripsi kanal YouTube resmi** masing-masing akademisi/komunitas—bisa langsung kamu buka di aplikasi TikTok/Instagram setelah login.
 > - **Tautan yang Dieliminasi:** Beberapa video YouTube berstatus *unavailable* dan `colinpurrington.com/tips/poster-design/` (gagal dibuka saat pengecekan otomatis) **telah dibuang** dan diganti dengan sumber yang terverifikasi penuh.
 
@@ -104,3 +104,19 @@
 | 48 | **DrawBioMed** | Instagram (`@drawbiomed`) | EN | Tips visualisasi grafik sains, ilustrasi ilmiah, dan desain poster konferensi | [Buka Instagram](https://www.instagram.com/drawbiomed/) |
 | 49 | **Ilmuan Muda** | Instagram (`@ilmuan_muda`) | ID | Edukasi singkat lomba KTI/LKTI, pencarian ide riset, dan judul karya ilmiah | [Buka Instagram](https://www.instagram.com/ilmuan_muda/) |
 | 50 | **Sentosa Foundation** | Instagram (`@sentosafoundation`) | ID | Tips cepat LKTI, esai ilmiah, dan informasi kompetisi karya tulis mahasiswa/pelajar | [Buka Instagram](https://www.instagram.com/sentosafoundation/) |
+
+---
+
+## Bagian 5 — Engineering Paper, Desain Gambar Teknis & Kebijakan AI (8 Sumber Tambahan Terverifikasi)
+
+| No | Judul Sumber | Institusi / Kreator | Format | Bahasa | Fokus Materi Utama | Tautan |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 51 | **Structure Your Paper — Engineering & Conference Standards** | IEEE Author Center | Panduan Resmi | EN | Struktur paper teknik: abstrak ≤250 kata tanpa rumus/singkatan, metode reprodusibel, persamaan, keterbatasan, & kesimpulan | [Buka IEEE](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/structure-your-paper/) |
+| 52 | **Figure Design CommKit — Signal-to-Noise & Captions** | MIT Biological Engineering CommLab | Panduan Web | EN | Prinsip 1 gambar = 1 pesan, memilih tabel vs grafik, standar caption berdiri sendiri, dan contoh plotting R/Python | [Buka MIT CommLab](https://mitcommlab.mit.edu/be/commkit/figure-design/) |
+| 53 | **Journal Article: Results — Organizing Results by Figures** | MIT Mechanical Engineering CommLab | Panduan Web | EN | Cara insinyur MIT menyusun Bab Hasil mengikuti urutan Figure (rationale → observation → closing) | [Buka MIT CommLab](https://mitcommlab.mit.edu/meche/commkit/journal-article-results/) |
+| 54 | **Improve Your Graphics — Format, Font & Colorblind-Safe** | IEEE Author Center | Panduan Teknis | EN | Spesifikasi grafis paper teknik: format vector/PNG/PDF, font cetak 9–10 pt, kontras greyscale, & aksesibilitas warna | [Buka IEEE](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/improve-your-graphics/) |
+| 55 | **Using Generative AI for Scientific Writing & Journal Policies** | MIT CEE Communication Lab (Nov 2026) | Panduan Kebijakan | EN | Ringkasan kebijakan AI (Elsevier, Nature, Science, PLOS), contoh template resmi *AI Disclosure Statement*, & pelacakan penggunaan AI | [Buka MIT CEE](https://mitcommlab.mit.edu/cee/2026/11/01/using-generative-ai-for-your-scientific-writing-be-aware-of-journal-policies/) |
+| 56 | **Generative AI Policies for Journals** | Elsevier Publishing Ethics | Kebijakan Resmi | EN | Batas resmi penggunaan Generative AI untuk keterbacaan bahasa, tanggung jawab penuh penulis, & format deklarasi wajib | [Buka Elsevier](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals) |
+| 57 | **How to MASSIVELY Enhance Clarity in Your Science Figures** | Di Carlo Lab UCLA (`@DiCarloLabUCLA` · 56 rb views) | YouTube | EN | Tutorial mengatur ukuran kanvas figure sesuai lebar kolom paper, ukuran font minimum (7–11 pt), dan kejelasan skema ilmiah | [Tonton di YouTube](https://www.youtube.com/watch?v=1XKHm8MJt1I) |
+| 58 | **How To Create Strong Figures for Your Thesis or Research Paper** | YouTube Academic Tutorial | YouTube | EN | Cara melengkapi judul, legenda, *scale bars*, dan anotasi angka di caption agar juri langsung menangkap bukti grafik | [Tonton di YouTube](https://www.youtube.com/watch?v=caZ_wcOd6JM) |
+
