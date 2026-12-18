@@ -1006,9 +1006,53 @@ button {
   font-weight: 600;
 }
 
+.directory-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 340px;
+  padding: 9px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background-color: var(--bg-surface);
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink-primary);
+  transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease);
+}
+
+.search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+}
+
 .directory-count {
   font-size: 0.875rem;
   color: var(--ink-muted);
+}
+
+.directory-empty {
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
+
+.tag--social {
+  background-color: #E0F2FE;
+  color: #075985;
 }
 
 .resource-index {
